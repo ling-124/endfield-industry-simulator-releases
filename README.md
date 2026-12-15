@@ -2,7 +2,7 @@
 
 离线设计四号谷地和武陵的工厂。自己摆设备、接传送带和气液管道，也可以保留现有产线，让工坊用剩余空间增产，再试卖三天，看每天能赚多少调度券。
 
-**[下载 Windows x64 便携版 · v1.1.0 · 13.2 MiB](https://github.com/ling-124/endfield-industry-simulator-releases/releases/download/v1.1.0/Endfield-Industry-Simulator-v1.1.0-Windows-x64-Portable.zip)**　·　[版本说明](https://github.com/ling-124/endfield-industry-simulator-releases/releases/tag/v1.1.0)　·　[SHA-256 校验文件](https://github.com/ling-124/endfield-industry-simulator-releases/releases/download/v1.1.0/SHA256SUMS.txt)
+**[下载 Windows x64 便携版 · v1.1.1 · 13.3 MiB](https://github.com/ling-124/endfield-industry-simulator-releases/releases/download/v1.1.1/Endfield-Industry-Simulator-v1.1.1-Windows-x64-Portable.zip)**　·　[版本说明](https://github.com/ling-124/endfield-industry-simulator-releases/releases/tag/v1.1.1)　·　[SHA-256 校验文件](https://github.com/ling-124/endfield-industry-simulator-releases/releases/download/v1.1.1/SHA256SUMS.txt)
 
 完整解压 ZIP 到可写目录，双击 **分区工坊.exe**。无需启动游戏或登录。需要 Microsoft Edge WebView2 运行时。
 
@@ -20,11 +20,16 @@
 
 ## 开始设计
 
+在画布按 **E** 铺传送带，按 **Q** 接武陵气液管道。点上游输出口，再点下游入口，或直接拖接。分区工坊里点空地添加拐点，按 **Backspace** 撤回最后一个。切换布线工具会取消未接完的线，重复按当前工具键会保留拐点。
+
+在主工作台按 **Q** 会打开独立保存的武陵图纸，按 **F9** 返回。四号谷地工坊使用传送带，按 **Q** 会提示切换地区。原来的 **B** 和 **G** 仍可用。
+
 ![分区工坊中的武陵城水气联产示例](images/workshop.png)
 
 | 想做什么 | 在分区工坊里操作 |
 | --- | --- |
-| 自己画工厂 | 按 **Ctrl + N** 选场地和扩建阶段。按 **B** 铺传送带、**G** 接气液管、**U** 接暗管。 |
+| 自己画工厂 | 按 **Ctrl + N** 选场地和扩建阶段。**E** 传送带、**Q** 管道、**U** 配对暗管。 |
+| 框选和看边界 | **Shift + Q** 框选设备，**Shift + E** 叠加各阶段的扩建边界。 |
 | 按矿量和产物规划 | 按 **F6** 填每分钟矿量、选产物。工坊一起安排供电。已有设计可选「保留原线增产」。 |
 | 按据点赚调度券 | 按 **F7** 勾选据点和货物，选「持续赚券」。在预览里试卖 72 小时，检查每天收入、满仓和供电。 |
 | 保存或打开蓝图 | 按 **Ctrl + S** 保存，按 **Ctrl + O** 导入。选「蓝图 → 示例工程」里的 40 号或 41 号，可直接体验两地的多货物规划。 |
