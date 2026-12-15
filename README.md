@@ -2,13 +2,25 @@
 
 离线设计四号谷地和武陵的工厂。自己摆设备、接传送带和气液管道，也可以保留现有产线，让工坊用剩余空间增产，再试卖三天，看每天能赚多少调度券。
 
-**[下载 Windows x64 便携版 · v1.0.0 · 12.4 MiB](https://github.com/ling-124/endfield-industry-simulator-releases/releases/download/v1.0.0/Endfield-Industry-Simulator-v1.0.0-Windows-x64-Portable.zip)**　·　[版本说明](https://github.com/ling-124/endfield-industry-simulator-releases/releases/tag/v1.0.0)　·　[SHA-256 校验文件](https://github.com/ling-124/endfield-industry-simulator-releases/releases/download/v1.0.0/SHA256SUMS.txt)
+**[下载 Windows x64 便携版 · v1.1.0 · 13.2 MiB](https://github.com/ling-124/endfield-industry-simulator-releases/releases/download/v1.1.0/Endfield-Industry-Simulator-v1.1.0-Windows-x64-Portable.zip)**　·　[版本说明](https://github.com/ling-124/endfield-industry-simulator-releases/releases/tag/v1.1.0)　·　[SHA-256 校验文件](https://github.com/ling-124/endfield-industry-simulator-releases/releases/download/v1.1.0/SHA256SUMS.txt)
 
 完整解压 ZIP 到可写目录，双击 **分区工坊.exe**。无需启动游戏或登录。需要 Microsoft Edge WebView2 运行时。
 
-![分区工坊中的武陵城水气联产示例](images/workshop.png)
+## F10 工业简报
+
+在画布上按 **F10**，蓝线看生产，黄线看消耗。点星标置顶，按 **/** 查找。某种材料总在缺货时，点开它，查看仓库、在途、发电用料和本段卖出数量，再点设备回到画布定位。
+
+![武陵城生产页，查看每分钟的产出、消耗和额定产能](images/production.png)
+
+按 **Q** 或 **E** 切换电力页，核对用电负载、储电、各基地用电和实际停电时间。点热能池可查供料。
+
+![武陵供电与负载曲线、储电和各热能池的剩余燃料时间](images/power.png)
+
+右下选择近 10 分钟、1 小时、1 天或 7 天。右上可快进当前仿真，已开启自动交付时会扣库存，底栏显示本段入账。星标和统计时段会保存，重置、修改布局或重启后重新统计。只想试算时按 **Shift + F10**，从初始条件独立试跑全天。
 
 ## 开始设计
+
+![分区工坊中的武陵城水气联产示例](images/workshop.png)
 
 | 想做什么 | 在分区工坊里操作 |
 | --- | --- |
@@ -29,6 +41,6 @@
 
 ## 使用提示
 
-- 三个入口共用本地工作区，切换程序前请先退出上一个窗口。更新前请备份「数据」和「蓝图」文件夹。
+- 三个入口共用本地工作区，切换程序前请先退出上一个窗口。更新时先关闭旧版，另行解压新版。备份旧版的「数据」和「蓝图」后，可将「数据」里的工作区 JSON 和个人蓝图复制到新目录。
 - 非官方规划工具，按本版内置规则估算，忽略禁建区。极限规划会搜索高产布局，无法保证全局最优。实际收益取决于游戏版本、据点进度和交付条件。
 - 此仓库只存放说明和截图。GitHub 自动生成的 **Source code** 压缩包也只包含这些内容。请从上方下载便携版。
