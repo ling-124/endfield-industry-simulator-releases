@@ -2,9 +2,19 @@
 
 离线设计四号谷地和武陵的工厂。自己摆设备、接传送带和气液管道，也可以保留现有产线，让工坊用剩余空间增产，再试卖三天，看每天能赚多少调度券。
 
-**[下载 Windows x64 便携版 · v1.1.1 · 13.3 MiB](https://github.com/ling-124/endfield-industry-simulator-releases/releases/download/v1.1.1/Endfield-Industry-Simulator-v1.1.1-Windows-x64-Portable.zip)**　·　[版本说明](https://github.com/ling-124/endfield-industry-simulator-releases/releases/tag/v1.1.1)　·　[SHA-256 校验文件](https://github.com/ling-124/endfield-industry-simulator-releases/releases/download/v1.1.1/SHA256SUMS.txt)
+**[下载 Windows x64 便携版 · v1.2.0 · 13.6 MiB](https://github.com/ling-124/endfield-industry-simulator-releases/releases/download/v1.2.0/Endfield-Industry-Simulator-v1.2.0-Windows-x64-Portable.zip)**　·　[版本说明](https://github.com/ling-124/endfield-industry-simulator-releases/releases/tag/v1.2.0)　·　[SHA-256 校验文件](https://github.com/ling-124/endfield-industry-simulator-releases/releases/download/v1.2.0/SHA256SUMS.txt)
 
 完整解压 ZIP 到可写目录，双击 **分区工坊.exe**。无需启动游戏或登录。需要 Microsoft Edge WebView2 运行时。
+
+## F6 全产物规划
+
+按 **F6** 打开「生产目标」，选「非交易品」就能单独看本地区没有据点收购的产品。按产物、设备或原料搜索，点信息图标看用量，再点原料逐级查配方。勾选后填写每分钟目标，留空时尽量增产。采用或导出方案时会保存目标和数量。
+
+![武陵 46 号工程同时生产砂糖、瓶装兽奶、罐装和到罐水蒸气，余地用于卖货](images/products.png)
+
+- 按 [1.7.2 / 12641590-7 机器配方表](https://data.akedata.wiki/public/1.7.2/12641590-7/TableCfg/FactoryMachineCraftTable.json) 整理的 244 种产物已纳入目录。武陵常驻 225 种，另有两期互斥的活动复盘，分别增加 8 种或 11 种。四号谷地支持其中 76 种。只靠场外采集、手工制作或烹饪得到的物品不在机器生产范围内。
+- 想兼顾收益，先在「按货选品」勾选据点与商品，切回「生产目标」选「余地卖货」。自用品不会被计入调度券。缺少脆蔗、兽奶等外供原料时，可按提示补填每分钟供应量。
+- 按 **Ctrl + O** 导入 46 号工程，再按 **F6** 选「已选」。这份样例只卖息壤和赤铜零件，按样例供给与默认据点条件，三天模拟入账 2,362,830 张调度券。气液按末端到罐量计，额定试排假定定期取用，正常运行满 500 份会停流。灌装成品单独统计。
 
 ## F10 工业简报
 
@@ -34,7 +44,7 @@
 | 按据点赚调度券 | 按 **F7** 勾选据点和货物，选「持续赚券」。在预览里试卖 72 小时，检查每天收入、满仓和供电。 |
 | 保存或打开蓝图 | 按 **Ctrl + S** 保存，按 **Ctrl + O** 导入。选「蓝图 → 示例工程」里的 40 号或 41 号，可直接体验两地的多货物规划。 |
 
-随附 45 份示例工程。01–16 号适用于主工作台，17–45 号适用于分区工坊。想切换工作台，先关闭面板，再按 **F9**。
+随附 46 份示例工程。01–16 号适用于主工作台，17–46 号适用于分区工坊。想切换工作台，先关闭面板，再按 **F9**。
 
 ## 从选品到试卖
 
